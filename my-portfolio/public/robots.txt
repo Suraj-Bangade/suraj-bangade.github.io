@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://suraj-bangade.github.io/sitemap.xml
+Sitemap: https://imsuraj.dev/sitemap.xml
